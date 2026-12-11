@@ -50,6 +50,15 @@ The existing GitHub Pages site publishes the root of the `main` branch. Push the
 
 ## Asset provenance
 
+Representative benchmark logos are stored locally, unmodified, from official sources (retrieved December 11, 2026):
+
+- Higgsfield: https://higgsfield.ai/icon.png
+- Dreamina: https://sf16-web-login-neutral.capcutstatic.com/obj/capcut-web-login-static/growth/dreamina/landing_page/static/svg/dreamina-a6-logo.9bdfbbc8a1.svg
+- Kling AI: https://s16-kling.klingai.com/kos/s101/nlav112918/kling-homepage-aio/logo-180x180.png
+- PixVerse: https://cdn.pixverse.ai/media/pixverse/favicon.svg
+
+Project details distinguish research recommendations and concept proposals from measured business outcomes. The eight-lens research framework is expandable; the default view emphasizes outputs and visual summaries.
+
 Vivix wordmark source: https://vivix.ai/_next/static/media/home-v2-logo.1je54ji3b5rl8.svg (retrieved December 11, 2026). The original vector is stored locally without changes. The dark project panel uses CSS to display a white version.
 
 Manrope and DM Sans are served locally under the SIL Open Font License. See the license text files in `assets/fonts/`.

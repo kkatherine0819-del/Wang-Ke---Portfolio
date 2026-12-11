@@ -71,42 +71,10 @@ const experiences = [
 ];
 
 const projects = {
-  vivix:{en:{meta:'VIVIX / STRATEGY INTERNSHIP / 2026',title:'What gets an AI platform off the ground?',intro:'An upcoming AI video platform needed a clearer view of launch priorities and initial acquisition. I developed a framework to learn from comparable platforms’ growth journeys.',stages:[
-    ['Frame the question','Selected comparable AI video platforms using visibility, user-scale estimates and available business information. Built an eight-part framework spanning starting resources, resource allocation, user validation, growth inflection points, growth mechanisms, distribution, sustainable operations and commercialization.'],
-    ['Connect the evidence','Compared 7+ platforms through product research, social media activity, creator partnerships and campaign examples. Used web and app activity estimates to map the market and prioritize deeper research.'],
-    ['Translate into recommendations','Identified viral templates as a recurring acquisition mechanism. Recommended shareable templates, a short path from social content to product use, and launch campaigns that connect attention with hands-on creation.']
-  ],note:'My focus: framework design, competitor research and recommendations presented to the strategy team.'},zh:{meta:'VIVIX / 战略实习 / 2026',title:'AI 平台的第一批用户，从哪里来？',intro:'围绕即将上线的 AI 视频平台，研究如何确定首发重点与初始获客路径。我通过对标同类平台的成长过程，搭建了结构化分析框架。',stages:[
-    ['拆解问题','结合声量、用户规模估计及可获取的商业信息筛选同类平台。框架覆盖起点资源、资源投入、首轮验证、增长拐点、核心增长机制、传播验证、长期运营与商业验证。'],
-    ['连接证据','对 7 家以上平台进行研究，比较产品能力、社媒运营、Creator 合作与 Campaign 案例；通过 Web 与 App 活跃数据进行市场 Mapping，确定进一步深挖的优先级。'],
-    ['形成建议','将易传播模板识别为多家竞品反复出现的获客机制，建议优先推出可分享的模板、缩短从站外内容到产品创作的路径，并通过上线 Campaign 承接关注。']
-  ],note:'个人贡献：搭建框架、竞品研究、综合分析，并向战略团队汇报建议。'}},
-  enterprise:{en:{meta:'VIVIX / B2B PRODUCTIZATION / 2026',title:'From model capability to enterprise offering.',intro:'A model’s technical capability is only part of what an enterprise buys. This research examined how competitors connected interactive video capabilities with usable products and specific business scenarios.',stages:[
-    ['Compare enterprise offerings','Tested and scanned interactive video and digital-human platforms, comparing use cases, product features and the ways businesses could configure and use the offering.'],
-    ['Understand the commercial layer','Benchmarked subscription structures, entitlements and video-model unit prices. Converted model costs to a consistent per-second basis across resolutions, versions and credit packages.'],
-    ['Support product and operating choices','Synthesized competitor productization approaches to inform Vivix’s B2B strategy. Separately compared customer support mechanisms and recommended AI-agent support combined with human assistance for overseas users.']
-  ],note:'My focus: competitor benchmarking of enterprise product design, commercial structures and customer support.'},zh:{meta:'VIVIX / B2B 产品化研究 / 2026',title:'从模型能力，到企业产品。',intro:'企业购买的不仅是模型技术，也包括可配置、可使用的产品与明确的业务应用。本研究从竞品供给侧，比较交互视频能力如何转化为企业产品。',stages:[
-    ['比较企业产品','体验并扫描交互视频与数字人平台，比较应用场景、产品功能，以及企业配置和使用产品的方式。'],
-    ['梳理商业化设计','研究会员档位、权益与视频模型价格，按分辨率、版本和积分套餐，将单价统一换算至每秒成本，形成可比口径。'],
-    ['支持产品与运营判断','综合竞品产品化方式，为 Vivix 的 B2B 战略提供参考；另对客服工具、渠道和服务机制开展比较，提出客服 Agent 与人工结合的海外支持建议。']
-  ],note:'个人贡献：企业产品设计、商业化结构与客户支持机制的竞品对标研究。'}},
-  ordinary:{en:{meta:'OLIVER WYMAN IMPACT HONG KONG / CASE COMPETITION / APR 2026',title:'A different kind of beauty intelligence.',intro:'As part of a four-person team, I helped develop an AI-enabled growth strategy for The Ordinary, exploring how technology could improve product discovery and customer engagement.',stages:[
-    ['Find the opportunity','Built a product matrix and competitor benchmark, identifying positioning opportunities in affordable, high-potency skincare and gaps in AI-enabled engagement.'],
-    ['Connect the experience','Designed a “2+1” concept: an in-store AI Lab, an AI-enabled retail shelf and an online product advisor. The concept linked physical discovery with personalized digital guidance.'],
-    ['Make the recommendation clear','Contributed competitive analysis and experience design to the team’s growth strategy, connecting the proposed AI touchpoints to customer needs and the brand’s positioning.']
-  ],note:'Concept proposal developed for the Oliver Wyman IMPACT undergraduate case competition.'},zh:{meta:'奥纬咨询 IMPACT 香港赛区 / 案例竞赛 / 2026 年 4 月',title:'为护肤体验，加入新的智能。',intro:'作为四人团队成员，为 The Ordinary 制定 AI 驱动的增长策略，探索技术如何改善产品发现与客户互动。',stages:[
-    ['发现机会','搭建产品矩阵并对标竞品，在平价高功效护肤领域识别定位机会，以及品牌在 AI 互动体验上的差异。'],
-    ['连接体验','设计“2+1”体验框架：线下 AI Lab、AI 智能货架及在线产品顾问，连接实体产品发现与个性化数字建议。'],
-    ['清晰呈现策略','负责竞品分析与体验框架设计，将拟议的 AI 触点与客户需求和品牌定位联系起来，形成团队增长方案的一部分。']
-  ],note:'奥纬咨询 IMPACT 本科案例竞赛概念方案。'}},
-  academic:{en:{meta:'THE UNIVERSITY OF HONG KONG / COURSE PROJECTS / JAN — APR 2026',title:'Different businesses. The same curiosity.',intro:'Four academic cases using Asia Case Research Centre materials: Tencent AI, Volkswagen, Maxim’s Cakes and Bistro Concept. Each offered a different lens on commercial decision-making.',stages:[
-    ['Understand the business context','Assessed market conditions, strategic issues and operating models across technology, mobility, consumer brands and hospitality.'],
-    ['Test the business case','Built profitability, break-even and return-on-investment analyses to evaluate the financial feasibility of proposed recommendations.'],
-    ['Present and refine','Presented findings to peers and industry professionals, incorporating feedback to strengthen the recommendations and supporting analysis.']
-  ],note:'Academic coursework using Asia Case Research Centre materials.'},zh:{meta:'香港大学 / 课程项目 / 2026 年 1—4 月',title:'不同的行业，同样的好奇心。',intro:'基于亚洲案例研究中心资料，分析腾讯 AI、大众汽车、美心蛋糕及 Bistro Concept 四个学术案例，从不同角度理解商业决策。',stages:[
-    ['理解商业环境','分析科技、汽车、消费品牌及餐饮行业的市场环境、战略问题与经营模式。'],
-    ['评估方案可行性','开展盈利能力、盈亏平衡与投资回报分析，检验拟议建议的财务可行性。'],
-    ['汇报与迭代','向同学及行业人士汇报研究发现，根据反馈进一步完善建议与支持分析。']
-  ],note:'基于亚洲案例研究中心资料开展的学术课程项目。'}}
+  vivix:{en:{meta:'VIVIX / STRATEGY INTERNSHIP / 2026'},zh:{meta:'VIVIX / 战略实习 / 2026'}},
+  enterprise:{en:{meta:'VIVIX / B2B PRODUCTIZATION / 2026'},zh:{meta:'VIVIX / B2B 产品化研究 / 2026'}},
+  ordinary:{en:{meta:'OLIVER WYMAN IMPACT HONG KONG / CASE COMPETITION / APR 2026'},zh:{meta:'奥纬咨询 IMPACT 香港赛区 / 案例竞赛 / 2026 年 4 月'}},
+  academic:{en:{meta:'THE UNIVERSITY OF HONG KONG / COURSE PROJECTS / JAN — APR 2026'},zh:{meta:'香港大学 / 课程项目 / 2026 年 1—4 月'}}
 };
 
 const english = new Map([...document.querySelectorAll('[data-t]')].map(el=>[el.dataset.t,el.innerHTML]));
@@ -138,8 +106,38 @@ function renderExperience(){
 }
 
 function renderProject(id){
-  const project=projects[id][language];
-  document.getElementById('dialog-content').innerHTML=`<span class="dialog-meta">${project.meta}</span><h2 class="dialog-title" id="dialog-title">${project.title}</h2><p class="dialog-intro">${project.intro}</p><div class="dialog-stages">${project.stages.map(([title,body],i)=>`<div class="dialog-stage"><span>0${i+1}</span><div><h4>${title}</h4><p>${body}</p></div></div>`).join('')}</div><p class="dialog-note">${project.note}</p>`;
+  const project=projects[id][language], cn=language==='zh';
+  const t=(en,zh)=>cn?zh:en;
+  const heading=text=>`<h3 class="visual-label">${text}</h3>`;
+  const flow=items=>`<ol class="visual-flow">${items.map((text,i)=>`<li><span class="flow-index">0${i+1}</span><strong>${text}</strong></li>`).join('')}</ol>`;
+  const result=(label,title,body)=>`<section class="visual-result"><span>${label}</span><h3>${title}</h3><p>${body}</p></section>`;
+  let content='',title='',note='';
+  if(id==='vivix'){
+    title=t('A launch strategy, built from market evidence.','从市场对标，到冷启动策略。');
+    content=`<div class="benchmark-board"><div class="benchmark-stat"><strong>7<span>+</span></strong><p>${t('AI video platforms benchmarked','AI 视频平台对标')}</p></div><div class="platform-panel"><span class="visual-label">${t('SELECTED BENCHMARKS','代表性研究对象')}</span><div class="platform-logos"><div><img src="assets/images/platforms/higgsfield.png" alt="" width="36" height="36"><strong>Higgsfield</strong></div><div class="dreamina-logo"><img src="assets/images/platforms/dreamina.svg" alt="Dreamina" width="130" height="26"></div><div><img src="assets/images/platforms/kling.png" alt="" width="36" height="36"><strong>KLING AI</strong></div><div><img src="assets/images/platforms/pixverse.svg" alt="" width="36" height="36"><strong>PixVerse</strong></div></div></div></div>`;
+    content+=result(t('KEY RECOMMENDATION','核心建议'),t('Lead with shareable templates.','以易传播模板，撬动首轮获客。'),t('Pair a clear hero feature with creator-led launch campaigns.','聚焦核心功能，结合 Creator 合作与上线 Campaign。'));
+    content+=heading(t('PROPOSED ACQUISITION LOOP','建议的获客闭环'))+flow(t(['Discover a demo','Try a template','Create & share'],['社媒看见效果','进入模板创作','分享作品传播']));
+    content+=`<details class="research-method"><summary>${t('Behind the recommendation: 8 research lenses','建议背后：8 个研究维度')} <span>＋</span></summary><div class="lens-grid">${t(['Starting resources','Resource allocation','Initial validation','Growth inflection','Growth mechanism','Distribution','Retention & reuse','Commercial validation'],['起点资源','资源投入','首轮验证','增长拐点','增长机制','传播验证','长期运营','商业验证']).map((x,i)=>`<span><small>0${i+1}</small>${x}</span>`).join('')}</div></details>`;
+    note=t('My contribution: research framework, benchmarking and recommendations presented to the strategy team.','个人贡献：搭建框架、竞品对标与策略建议，并向战略团队汇报。');
+  }else if(id==='enterprise'){
+    title=t('Turning AI capability into a business offering.','让 AI 能力，成为企业产品。');
+    content+=flow(t(['Model capability','Product packaging','Enterprise use'],['模型能力','产品化包装','企业应用']));
+    content+=`<div class="research-tiles">${t([['01','Product design','Use cases · Features · Configuration'],['02','Pricing benchmark','Cost / second · Tiers · Entitlements'],['03','Customer support','Tools · Channels · Service models']],[['01','产品化研究','场景 · 功能 · 企业配置'],['02','定价对标','每秒成本 · 档位 · 权益'],['03','客服机制','工具 · 渠道 · 服务模式']]).map(([num,a,b])=>`<div><span>${num}</span><h3>${a}</h3><p>${b}</p></div>`).join('')}</div>`;
+    content+=result(t('RESEARCH OUTPUT','研究产出'),t('B2B product & operating recommendations','B2B 产品与运营建议'),t('Product-packaging benchmarks, comparable pricing and a hybrid AI-agent + human support proposal.','形成产品包装对标、可比定价参考，并提出「客服 Agent ＋ 人工」支持方案。'));
+    note=t('My contribution: competitor research and synthesis supporting B2B strategy discussions.','个人贡献：竞品研究与综合分析，为 B2B 战略讨论提供参考。');
+  }else if(id==='ordinary'){
+    title=t('One connected skincare journey.','连接线下发现与线上建议。');
+    content+=`<div class="concept-board"><div class="concept-equation">2<span>+</span>1</div><p>${t('An AI-enabled growth concept for The Ordinary','为 The Ordinary 设计 AI 增长概念')}</p><div class="concept-touchpoints"><div><span>${t('OFFLINE / 01','线下 / 01')}</span><h3>AI Lab</h3></div><div><span>${t('OFFLINE / 02','线下 / 02')}</span><h3>${t('AI retail shelf','AI 智能货架')}</h3></div><div><span>${t('ONLINE / 01','线上 / 01')}</span><h3>${t('Product advisor','在线产品顾问')}</h3></div></div></div>`;
+    content+=result(t('TEAM DELIVERABLE','团队产出'),t('An integrated AI growth proposal','AI 驱动的整合增长方案'),t('Competitive positioning + connected customer touchpoints.','竞品定位分析 ＋ 线上线下一体化体验设计。'));
+    note=t('My contribution: competitive analysis and experience framework. Concept proposal by a four-person case-competition team.','个人贡献：竞品分析与体验框架。四人团队案例竞赛概念方案。');
+  }else{
+    title=t('Four cases. Financially grounded recommendations.','四个案例，用财务分析检验判断。');
+    content+=`<div class="business-cases">${t([['Tencent AI','TECHNOLOGY'],['Volkswagen','MOBILITY'],['Maxim’s Cakes','CONSUMER'],['Bistro Concept','HOSPITALITY']],[['腾讯 AI','科技'],['大众汽车','汽车'],['美心蛋糕','消费品牌'],['Bistro Concept','餐饮']]).map(([a,b])=>`<div><span>${b}</span><h3>${a}</h3></div>`).join('')}</div>`;
+    content+=heading(t('FINANCIAL FEASIBILITY LENSES','财务可行性分析'))+flow(t(['Profitability','Break-even','Return on investment'],['盈利能力','盈亏平衡','投资回报']));
+    content+=result(t('DELIVERABLES','项目产出'),t('Recommendations + case presentations','分析建议 ＋ 案例汇报'),t('Business context → financial analysis → strategic recommendation.','从商业环境出发，以财务分析支撑战略建议。'));
+    note=t('HKU coursework using Asia Case Research Centre materials.','基于亚洲案例研究中心资料开展的香港大学课程项目。');
+  }
+  document.getElementById('dialog-content').innerHTML=`<span class="dialog-meta">${project.meta}</span><h2 class="dialog-title" id="dialog-title">${title}</h2><div class="project-visuals">${content}</div><p class="dialog-note">${note}</p>`;
 }
 
 function setLanguage(next){
