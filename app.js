@@ -16,7 +16,7 @@ const zh = {
   'work.ordinary.tag':'奥纬咨询案例竞赛', 'work.ordinary.title':'The Ordinary × AI',
   'work.ordinary.desc':'连接线下体验与线上建议的增长概念。',
   'work.academic.tag':'香港大学课程项目', 'work.academic.title':'四个商业案例',
-  'work.academic.desc':'结合战略判断与财务可行性分析。',
+  'work.academic.desc':'分析市场、商业模式与战略运营问题。',
   'work.open':'查看项目',
   'work.note':'精选实习研究、案例竞赛概念方案与学术分析，重点呈现我的研究思路与个人贡献。',
   'experience.label':'02 / 实习经历', 'experience.title':'在不同的商业环境，<br>磨炼分析与判断。',
@@ -88,7 +88,7 @@ const englishUpdates = {
   'work.ordinary.tag':'OLIVER WYMAN CASE COMPETITION', 'work.ordinary.title':'The Ordinary × AI',
   'work.ordinary.desc':'Connecting physical discovery with digital advice.',
   'work.academic.tag':'HKU ACADEMIC PROJECTS', 'work.academic.title':'Four business cases',
-  'work.academic.desc':'Strategy tested through financial analysis.', 'work.open':'View project'
+  'work.academic.desc':'Market, business-model and strategic analysis.', 'work.open':'View project'
 };
 Object.entries(englishUpdates).forEach(([key,value])=>english.set(key,value));
 let language='en';
@@ -131,10 +131,10 @@ function renderProject(id){
     content+=result(t('TEAM DELIVERABLE','团队产出'),t('An integrated AI growth proposal','AI 驱动的整合增长方案'),t('Competitive positioning + connected customer touchpoints.','竞品定位分析 ＋ 线上线下一体化体验设计。'));
     note=t('My contribution: competitive analysis and experience framework. Concept proposal by a four-person case-competition team.','个人贡献：竞品分析与体验框架。四人团队案例竞赛概念方案。');
   }else{
-    title=t('Four cases. Financially grounded recommendations.','四个案例，用财务分析检验判断。');
+    title=t('Four cases. Multiple business perspectives.','四个案例，多维商业判断。');
     content+=`<div class="business-cases">${t([['Tencent AI','TECHNOLOGY'],['Volkswagen','MOBILITY'],['Maxim’s Cakes','CONSUMER'],['Bistro Concept','HOSPITALITY']],[['腾讯 AI','科技'],['大众汽车','汽车'],['美心蛋糕','消费品牌'],['Bistro Concept','餐饮']]).map(([a,b])=>`<div><span>${b}</span><h3>${a}</h3></div>`).join('')}</div>`;
-    content+=heading(t('FINANCIAL FEASIBILITY LENSES','财务可行性分析'))+flow(t(['Profitability','Break-even','Return on investment'],['盈利能力','盈亏平衡','投资回报']));
-    content+=result(t('DELIVERABLES','项目产出'),t('Recommendations + case presentations','分析建议 ＋ 案例汇报'),t('Business context → financial analysis → strategic recommendation.','从商业环境出发，以财务分析支撑战略建议。'));
+    content+=heading(t('ANALYTICAL LENSES','分析视角'))+flow(t(['Market context','Business models','Strategy & operations'],['市场环境','商业模式','战略与运营']));
+    content+=result(t('DELIVERABLES','项目产出'),t('Recommendations + case presentations','分析建议 ＋ 案例汇报'),t('Developed recommendations, tested financial feasibility and refined the business case through feedback.','形成建议，结合财务分析检验可行性，并根据汇报反馈完善方案。'));
     note=t('HKU coursework using Asia Case Research Centre materials.','基于亚洲案例研究中心资料开展的香港大学课程项目。');
   }
   document.getElementById('dialog-content').innerHTML=`<span class="dialog-meta">${project.meta}</span><h2 class="dialog-title" id="dialog-title">${title}</h2><div class="project-visuals">${content}</div><p class="dialog-note">${note}</p>`;
